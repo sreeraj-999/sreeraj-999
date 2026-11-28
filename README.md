@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sreeraj E P</h1>
-<h3 align="center">A motivated MCA student</h3>
+<h3 align="center">MCA Student | Aspiring Full Stack Developer | MERN Stack & Python Enthusiast</h3>
 
 
 - 🌱 Learning and building projects with MERN Stack and Full Stack.
