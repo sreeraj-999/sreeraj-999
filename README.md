@@ -1,7 +1,13 @@
 <h1 align="center">Hi 👋, I'm Sreeraj E P</h1>
 <h3 align="center">A motivated MCA student</h3>
 
-- 🌱 I’m currently learning **Mern-Stack**
+- 🎓 Currently pursuing MCA (2025–2027).
+
+- 🌱 Learning and building projects with the MERN Stack.
+
+- 💻 Interested in Python, Java, Backend Development and Full Stack Development.
+
+- 🚀 Exploring software development and building practical projects.
 
 - 📫 How to reach me **sreerajep10@gmail.com**
 
