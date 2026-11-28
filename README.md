@@ -1,9 +1,8 @@
 <h1 align="center">Hi 👋, I'm Sreeraj E P</h1>
 <h3 align="center">A motivated MCA student</h3>
 
-- 🎓 Currently pursuing MCA (2025–2027).
 
-- 🌱 Learning and building projects with the MERN Stack.
+- 🌱 Learning and building projects with MERN Stack and Full Stack.
 
 - 💻 Interested in Python, Java, Backend Development and Full Stack Development.
 
